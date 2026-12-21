@@ -11,7 +11,7 @@ int main(void)
     if (scanf("%d", &n) != 1) return 0;
 
     /* TODO: n 個のキーをオープンアドレス法で挿入し、target を探索して idx と probes を出力 */
-　　for (int i = 0; i < n; i++)
+    for (int i = 0; i < n; i++)
     {
         int key;
         scanf("%d", &key);
